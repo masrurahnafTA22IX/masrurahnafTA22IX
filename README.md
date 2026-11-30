@@ -137,6 +137,7 @@ GPA: 4.16
 - **Portfolio:** https://masrurahnafptfo.site.je/
 - **LinkedIn:** https://www.linkedin.com/in/masrur-ahnaf-23ab32278/
 - **GitHub:** https://github.com/masrurahnafTA22IX
+- **Whatsapp:** +8801913199270
 - **Email:** masrur.ahnaf89@gmail.com
 
 ---
