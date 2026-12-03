@@ -135,10 +135,10 @@ GPA: 4.16
 ## Connect With Me
 
 - **Whatsapp:** https://wa.me/8801913199270
+- **Email:** masrur.ahnaf89@gmail.com
 - **Portfolio:** https://masrurahnafptfo.site.je/
 - **LinkedIn:** https://www.linkedin.com/in/masrur-ahnaf-23ab32278/
 - **GitHub:** https://github.com/masrurahnafTA22IX
-- **Email:** masrur.ahnaf89@gmail.com
 
 ---
 
